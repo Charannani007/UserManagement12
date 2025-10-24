@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserLibrary", "UserLibrary\UserLibrary.csproj", "{34C3A2CE-B600-4F9F-97E0-5987DC95FD50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserWebApi", "UserWebApi\UserWebApi.csproj", "{E7790FCE-7201-430D-AF18-BFC6B4B39462}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34C3A2CE-B600-4F9F-97E0-5987DC95FD50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34C3A2CE-B600-4F9F-97E0-5987DC95FD50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34C3A2CE-B600-4F9F-97E0-5987DC95FD50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34C3A2CE-B600-4F9F-97E0-5987DC95FD50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7790FCE-7201-430D-AF18-BFC6B4B39462}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7790FCE-7201-430D-AF18-BFC6B4B39462}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7790FCE-7201-430D-AF18-BFC6B4B39462}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7790FCE-7201-430D-AF18-BFC6B4B39462}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {966DF548-16B4-455F-BCCD-E7123D71601D}
+	EndGlobalSection
+EndGlobal
